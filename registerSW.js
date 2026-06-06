@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/gps-polygon-extractor-pv/sw.js', { scope: '/gps-polygon-extractor-pv/' })})}
